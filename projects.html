@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+        content="Applied Data Science graduate portfolio projects at Syracuse University.">
+
+  <title>Projects | Applied Data Science Portfolio</title>
+
+  <style>
+    :root {
+      --background: #0B1120;
+      --surface: #151E30;
+      --text: #F8FAFC;
+      --muted: #A8B3C7;
+      --accent: #F97316;
+      --border: #293449;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 22px 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .brand {
+      font-size: 17px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    a:hover {
+      color: var(--accent);
+    }
+
+    .hero {
+      padding: 90px 0 65px;
+      max-width: 850px;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-weight: bold;
+    }
+
+    h1 {
+      font-size: clamp(38px, 5vw, 58px);
+      line-height: 1.2;
+      letter-spacing: -2px;
+      margin: 20px 0;
+    }
+
+    h2 {
+      font-size: 32px;
+      letter-spacing: -1px;
+      margin-bottom: 20px;
+    }
+
+    h3 {
+      font-size: 20px;
+      margin-top: 0;
+    }
+
+    p {
+      color: var(--muted);
+    }
+
+    .hero p {
+      font-size: 19px;
+      max-width: 750px;
+    }
+
+    .project {
+      padding: 65px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .project-header {
+      margin-bottom: 35px;
+    }
+
+    .project-header p {
+      max-width: 800px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 28px;
+    }
+
+    .card p {
+      margin-bottom: 0;
+      font-size: 15px;
+    }
+
+    .wide-card {
+      margin-top: 20px;
+    }
+
+    .tag {
+      display: inline-block;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+    }
+
+    .outcomes {
+      margin-top: 25px;
+    }
+
+    .outcome-tag {
+      display: inline-block;
+      background: rgba(249, 115, 22, 0.1);
+      color: var(--accent);
+      border: 1px solid rgba(249, 115, 22, 0.3);
+      padding: 7px 13px;
+      border-radius: 5px;
+      margin: 5px 8px 5px 0;
+      font-size: 13px;
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--background);
+      padding: 13px 25px;
+      border-radius: 6px;
+      font-weight: bold;
+      margin-top: 25px;
+    }
+
+    .button:hover {
+      background: #FB923C;
+      color: var(--background);
+    }
+
+    .closing {
+      padding: 60px 0;
+      text-align: center;
+    }
+
+    .closing p {
+      max-width: 750px;
+      margin: auto;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 35px 0;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 65px 0;
+      }
+
+      .project {
+        padding: 45px 0;
+      }
+
+      .nav-links {
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header>
+    <div class="container">
+      <nav>
+        <a href="index.html" class="brand">
+          DATA SCIENCE PORTFOLIO
+        </a>
+
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="index.html#outcomes">Learning Outcomes</a>
+          <a href="index.html#about">About</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- PAGE INTRODUCTION -->
+    <section class="container hero">
+
+      <div class="eyebrow">
+        Syracuse University | Applied Data Science
+      </div>
+
+      <h1>Selected Projects</h1>
+
+      <p>
+        These three projects demonstrate how I have applied
+        data science concepts across different environments,
+        including environmental research, artificial intelligence,
+        cloud computing, and marketing analytics.
+      </p>
+
+      <p>
+        Each project reflects a different aspect of my academic
+        development and demonstrates how technical and analytical
+        skills can support practical decision-making.
+      </p>
+
+    </section>
+
+
+    <!-- PROJECT 1 -->
+    <section id="environmental-sensors" class="project">
+
+      <div class="container">
+
+        <div class="project-header">
+          <span class="tag">
+            IST 769 | ADVANCED BIG DATA MANAGEMENT
+          </span>
+
+          <h2>Environmental Sensor Analysis</h2>
+
+          <p>
+            Exploring how big data technologies can be used
+            to manage, process, and prepare environmental
+            observations for analysis.
+          </p>
+        </div>
+
+        <div class="grid">
+
+          <div class="card">
+            <h3>The Problem</h3>
+
+            <p>
+              Environmental research often involves large
+              amounts of information collected across
+              different locations and time periods.
+              Managing this information requires reliable
+              storage systems and efficient methods
+              for processing data.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Project Goals</h3>
+
+            <p>
+              The objective was to develop a data processing
+              environment capable of managing historical
+              environmental observations while exploring
+              different database technologies and
+              distributed computing methods.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Technologies</h3>
+
+            <p>
+              Python, Apache Hadoop, HDFS, Apache Spark,
+              MongoDB, Cassandra, and Parquet.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="card wide-card">
+          <h3>Approach and Methodology</h3>
+
+          <p>
+            The project used historical weather observations
+            from the National Oceanic and Atmospheric
+            Administration (NOAA), focusing on Miami,
+            Phoenix, and Seattle between 2020 and 2025.
+          </p>
+
+          <p>
+            The work involved preparing and validating
+            environmental records, organizing data for
+            storage, and exploring how different systems
+            could support processing and retrieval.
+          </p>
+
+          <p>
+            Hadoop and Spark supported distributed data
+            management and processing, while MongoDB and
+            Cassandra provided opportunities to explore
+            different database architectures.
+          </p>
+        </div>
+
+        <div class="grid" style="margin-top:20px;">
+
+          <div class="card">
+            <h3>Results and Insights</h3>
+
+            <p>
+              The initial data preparation included
+              approximately 101,000 environmental observations.
+              This work demonstrated the importance of
+              selecting appropriate storage and processing
+              technologies before conducting advanced analysis.
+            </p>
+
+            <p>
+              The prepared data provides a foundation for
+              comparing environmental conditions across
+              locations and exploring historical patterns.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>My Contribution</h3>
+
+            <p>
+              My work included configuring the data
+              environment, preparing and validating
+              records, working with different database
+              technologies, and troubleshooting
+              processing challenges.
+            </p>
+
+            <p>
+              The experience strengthened my understanding
+              of how multiple technologies work together
+              to support data science.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="outcomes">
+
+          <h3>Program Learning Outcomes Demonstrated</h3>
+
+          <span class="outcome-tag">
+            1. Data Management
+          </span>
+
+          <span class="outcome-tag">
+            2. Actionable Insights
+          </span>
+
+          <span class="outcome-tag">
+            4. Programming
+          </span>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- PROJECT 2 -->
+    <section id="resume-screening" class="project">
+
+      <div class="container">
+
+        <div class="project-header">
+          <span class="tag">
+            IST 615 | CLOUD MANAGEMENT
+          </span>
+
+          <h2>AI-Powered Resume Screening System</h2>
+
+          <p>
+            Exploring how artificial intelligence and
+            cloud computing can help organizations
+            improve the efficiency of recruitment.
+          </p>
+        </div>
+
+        <div class="grid">
+
+          <div class="card">
+            <h3>The Problem</h3>
+
+            <p>
+              Recruiters often spend considerable time
+              manually reviewing resumes, especially
+              when organizations receive large numbers
+              of applications for a single position.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Project Goals</h3>
+
+            <p>
+              The objective was to design an AI-powered
+              system that could identify relevant
+              qualifications, compare applicants against
+              job requirements, and support more
+              efficient recruitment decisions.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Technologies</h3>
+
+            <p>
+              Microsoft Azure, Azure Blob Storage,
+              Azure Functions, Azure SQL Database,
+              and artificial intelligence concepts.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="card wide-card">
+          <h3>Approach and Methodology</h3>
+
+          <p>
+            The project explored a cloud-based architecture
+            for collecting resumes, storing applicant
+            information, and processing documents.
+          </p>
+
+          <p>
+            The proposed system would use artificial
+            intelligence to extract qualifications
+            and compare them against job requirements.
+          </p>
+
+          <p>
+            The design also considered cloud management
+            principles, including security, scalability,
+            and integration between services.
+          </p>
+        </div>
+
+        <div class="grid" style="margin-top:20px;">
+
+          <div class="card">
+            <h3>Results and Insights</h3>
+
+            <p>
+              The project illustrated how AI and cloud
+              computing could potentially reduce
+              repetitive administrative tasks and
+              help recruiters organize applicant information.
+            </p>
+
+            <p>
+              It also highlighted the need to evaluate
+              accuracy, fairness, privacy, and bias
+              before introducing automated recommendations
+              into real hiring decisions.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>My Contribution</h3>
+
+            <p>
+              My work focused on developing the system
+              concept, identifying suitable cloud
+              services, designing the proposed workflow,
+              and considering the technical and ethical
+              requirements of an AI-supported
+              recruitment process.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="outcomes">
+
+          <h3>Program Learning Outcomes Demonstrated</h3>
+
+          <span class="outcome-tag">
+            1. Data Management
+          </span>
+
+          <span class="outcome-tag">
+            2. Actionable Insights
+          </span>
+
+          <span class="outcome-tag">
+            6. Ethics
+          </span>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- PROJECT 3 -->
+    <section id="manteo" class="project">
+
+      <div class="container">
+
+        <div class="project-header">
+          <span class="tag">
+            MAR 653 | MARKETING ANALYTICS
+          </span>
+
+          <h2>Manteo Marketing Analytics</h2>
+
+          <p>
+            Using customer research and market feedback
+            to evaluate consumer preferences, pricing
+            expectations, and opportunities for
+            an outdoor product brand.
+          </p>
+        </div>
+
+        <div class="grid">
+
+          <div class="card">
+            <h3>The Problem</h3>
+
+            <p>
+              Developing a new product requires making
+              decisions about pricing, marketing,
+              and target customers.
+            </p>
+
+            <p>
+              As an emerging brand, Manteo needed
+              to better understand whether its initial
+              assumptions aligned with actual
+              customer preferences.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Project Goals</h3>
+
+            <p>
+              The objective was to understand
+              customer interest in a multifunctional
+              outdoor poncho, evaluate pricing
+              expectations, and identify opportunities
+              to improve marketing and product positioning.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Research Methods</h3>
+
+            <p>
+              Customer surveys, direct conversations,
+              sales observations, customer research,
+              and market analysis.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="card wide-card">
+          <h3>Approach and Methodology</h3>
+
+          <p>
+            Customer feedback was collected during
+            outdoor industry events through surveys,
+            conversations, and product sales.
+          </p>
+
+          <p>
+            The research focused on customer demographics,
+            purchasing behavior, product interest,
+            and pricing expectations.
+          </p>
+
+          <p>
+            Responses were reviewed to identify patterns
+            and compare customer preferences against
+            the assumptions used during product development.
+          </p>
+        </div>
+
+        <div class="grid" style="margin-top:20px;">
+
+          <div class="card">
+            <h3>Results and Insights</h3>
+
+            <p>
+              The research revealed interest from
+              customer groups outside the original
+              target audience, particularly older
+              women, including mothers and grandmothers.
+            </p>
+
+            <p>
+              Customer feedback also suggested
+              that many potential buyers expected
+              pricing below $100.
+            </p>
+
+            <p>
+              These observations provided useful
+              direction for reconsidering the target
+              audience, marketing messages,
+              and pricing strategy.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>My Contribution</h3>
+
+            <p>
+              My involvement included gathering
+              customer feedback, evaluating
+              responses, identifying potential
+              market opportunities, and considering
+              how the findings could influence
+              business decisions.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="card wide-card">
+
+          <h3>Limitations and Future Opportunities</h3>
+
+          <p>
+            Manteo is still developing its customer
+            database, and the available research
+            represents a limited sample.
+          </p>
+
+          <p>
+            While the findings can help guide
+            initial customer profiling and marketing
+            decisions, additional information
+            is needed before developing reliable
+            sales forecasts or predictive models.
+          </p>
+
+          <p>
+            Future research will focus on expanding
+            the customer dataset and evaluating
+            purchasing behavior over time.
+          </p>
+
+        </div>
+
+        <div class="outcomes">
+
+          <h3>Program Learning Outcomes Demonstrated</h3>
+
+          <span class="outcome-tag">
+            1. Data Management
+          </span>
+
+          <span class="outcome-tag">
+            2. Actionable Insights
+          </span>
+
+          <span class="outcome-tag">
+            5. Communication
+          </span>
+
+          <span class="outcome-tag">
+            6. Ethics and Responsible Data Use
+          </span>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- CLOSING -->
+    <section class="closing">
+
+      <div class="container">
+
+        <div class="eyebrow">
+          Academic Development
+        </div>
+
+        <h2>Connecting Technical Skills With Practical Value</h2>
+
+        <p>
+          Together, these projects demonstrate
+          how I have developed skills in data
+          management, analytical thinking,
+          technology evaluation, and communication.
+        </p>
+
+        <p>
+          Although each project addresses a different
+          problem, they share a common objective:
+          using information and technology to
+          support better decisions.
+        </p>
+
+        <a href="index.html" class="button">
+          Back to Homepage
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+
+      Syracuse University | MS Applied Data Science
+
+      <br>
+
+      Graduate Portfolio
+
+    </div>
+  </footer>
+
+</body>
+</html>
