@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+        content="Reflections on completing the Master of Science in Applied Data Science at Syracuse University.">
+
+  <title>Program Reflection | Applied Data Science Portfolio</title>
+
+  <style>
+    :root {
+      --background: #0B1120;
+      --surface: #151E30;
+      --text: #F8FAFC;
+      --muted: #A8B3C7;
+      --accent: #F97316;
+      --border: #293449;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.8;
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 22px 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .brand {
+      font-size: 17px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    a:hover {
+      color: var(--accent);
+    }
+
+    .hero {
+      padding: 90px 0 70px;
+      max-width: 850px;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-weight: bold;
+    }
+
+    h1 {
+      font-size: clamp(38px, 5vw, 58px);
+      line-height: 1.2;
+      letter-spacing: -2px;
+      margin: 20px 0;
+    }
+
+    h2 {
+      font-size: 29px;
+      letter-spacing: -0.5px;
+      margin-top: 0;
+      margin-bottom: 25px;
+    }
+
+    h3 {
+      font-size: 21px;
+    }
+
+    p {
+      color: var(--muted);
+      margin-bottom: 22px;
+    }
+
+    .hero p {
+      font-size: 19px;
+      max-width: 750px;
+    }
+
+    .article {
+      max-width: 820px;
+      margin: auto;
+      padding-bottom: 80px;
+    }
+
+    .article-section {
+      padding: 45px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-number {
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+    }
+
+    .highlight {
+      background: var(--surface);
+      border-left: 3px solid var(--accent);
+      padding: 25px 30px;
+      margin: 35px 0;
+      border-radius: 0 8px 8px 0;
+    }
+
+    .highlight p {
+      margin: 0;
+      color: var(--text);
+      font-size: 18px;
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--background);
+      padding: 13px 25px;
+      border-radius: 6px;
+      font-weight: bold;
+      margin-top: 25px;
+    }
+
+    .button:hover {
+      background: #FB923C;
+      color: var(--background);
+    }
+
+    .closing {
+      text-align: center;
+      padding: 50px 0;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 35px 0;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 65px 0;
+      }
+
+      .article-section {
+        padding: 35px 0;
+      }
+
+      .nav-links {
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+
+        <a href="index.html" class="brand">
+          DATA SCIENCE PORTFOLIO
+        </a>
+
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="index.html#outcomes">Learning Outcomes</a>
+          <a href="reflection.html">Reflection</a>
+        </div>
+
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="container hero">
+
+      <div class="eyebrow">
+        Syracuse University | MS Applied Data Science
+      </div>
+
+      <h1>
+        Reflections on My<br>
+        Data Science Journey
+      </h1>
+
+      <p>
+        Looking back on the experiences, challenges,
+        and lessons that shaped my understanding
+        of data science and its practical applications.
+      </p>
+
+    </section>
+
+    <article class="article">
+
+      <!-- SECTION 1 -->
+
+      <section class="article-section">
+
+        <div class="section-number">01 / INTRODUCTION</div>
+
+        <h2>Why I Pursued Applied Data Science</h2>
+
+        <p>
+          My decision to pursue a Master of Science in
+          Applied Data Science at Syracuse University
+          was influenced by my professional experience,
+          entrepreneurial interests, and growing curiosity
+          about artificial intelligence and emerging
+          technologies. Throughout my career, I have
+          worked in environments where decisions require
+          evaluating complex information, understanding
+          competing priorities, and determining how limited
+          resources can be used effectively.
+        </p>
+
+        <p>
+          While I already had experience in strategic
+          planning, program management, and business
+          operations, I recognized that I wanted a
+          stronger technical understanding of how
+          information could be collected, analyzed,
+          and used to support decisions. I had become
+          increasingly interested in the role that
+          artificial intelligence and machine learning
+          could play in improving organizational
+          processes and solving practical problems.
+        </p>
+
+        <p>
+          I was particularly interested in understanding
+          what happens behind the technology. It is one
+          thing to recognize that an AI system can
+          accomplish a task, but another to understand
+          how the information is processed, how a model
+          produces its results, and whether those results
+          are reliable enough to support a decision.
+        </p>
+
+        <p>
+          Applied Data Science appealed to me because
+          it offered an opportunity to connect technical
+          knowledge with practical applications. I wanted
+          an education that would complement my existing
+          professional experience while challenging me
+          to develop new technical and analytical abilities.
+        </p>
+
+      </section>
+
+
+      <!-- SECTION 2 -->
+
+      <section class="article-section">
+
+        <div class="section-number">02 / EXPECTATIONS</div>
+
+        <h2>What I Expected to Learn</h2>
+
+        <p>
+          When I entered the program, my expectations
+          were primarily centered on strengthening
+          my technical capabilities. I wanted to become
+          more comfortable working with programming
+          languages, understanding analytical methods,
+          and exploring the technologies that support
+          artificial intelligence and machine learning.
+        </p>
+
+        <p>
+          I also wanted to better understand the
+          relationship between data and decision-making.
+          In my professional experience, I had often
+          encountered situations where organizations
+          needed to evaluate information before committing
+          resources or determining a course of action.
+          I believed data science could provide more
+          systematic methods for approaching those problems.
+        </p>
+
+        <p>
+          Another expectation involved developing the
+          ability to evaluate emerging technologies
+          more independently. I wanted to move beyond
+          understanding what a technology was advertised
+          to accomplish and develop a better appreciation
+          for its actual capabilities, limitations,
+          and requirements.
+        </p>
+
+        <p>
+          Looking back, I believe the program helped
+          address these expectations, although my
+          understanding of what it means to be a data
+          science professional has become considerably
+          broader than I originally anticipated.
+        </p>
+
+      </section>
+
+
+      <!-- SECTION 3 -->
+
+      <section class="article-section">
+
+        <div class="section-number">03 / DATA MANAGEMENT</div>
+
+        <h2>Understanding the Importance of Data Management</h2>
+
+        <p>
+          One of the most important lessons I learned
+          throughout the program was that effective
+          data science begins long before the actual
+          analysis takes place. Data must first be
+          collected, organized, cleaned, stored, and
+          made accessible before it can be used
+          effectively.
+        </p>
+
+        <p>
+          Earlier in my studies, I was more interested
+          in the final results of an analysis than
+          the processes required to produce them.
+          However, working with different databases,
+          programming environments, and processing
+          technologies helped me understand that
+          data preparation is often one of the
+          most challenging parts of a project.
+        </p>
+
+        <p>
+          Through coursework involving relational
+          and non-relational databases, I gained
+          a better understanding of how different
+          systems manage information. I also learned
+          that selecting a database or processing
+          technology requires considering the
+          structure of the data, expected workloads,
+          scalability, and the needs of the application.
+        </p>
+
+        <p>
+          These experiences changed how I think about
+          technology selection. Rather than assuming
+          that the most advanced solution is always
+          the best option, I now recognize the
+          importance of choosing tools based on
+          the requirements of the problem.
+        </p>
+
+      </section>
+
+
+      <!-- SECTION 4 -->
+
+      <section class="article-section">
+
+        <div class="section-number">04 / BIG DATA PROJECT</div>
+
+        <h2>Environmental Sensor Analysis</h2>
+
+        <p>
+          One project that contributed significantly
+          to my technical development was the
+          Environmental Sensor Analysis project
+          completed in IST 769, Advanced Big Data
+          Management.
+        </p>
+
+        <p>
+          The project involved working with historical
+          environmental observations from the National
+          Oceanic and Atmospheric Administration.
+          The dataset included approximately 101,000
+          observations collected from Miami, Phoenix,
+          and Seattle between 2020 and 2025.
+        </p>
+
+        <p>
+          The objective was to explore how different
+          database technologies and distributed
+          computing systems could support the
+          management and processing of environmental
+          information. The project involved technologies
+          such as Apache Hadoop, Apache Spark, MongoDB,
+          Cassandra, Python, and Parquet.
+        </p>
+
+        <p>
+          What made this experience valuable was
+          understanding how multiple technologies
+          must work together to support a broader
+          analytical process. Each technology serves
+          a particular purpose, and developing an
+          effective workflow requires understanding
+          how the different components interact.
+        </p>
+
+        <p>
+          The project also exposed me to the practical
+          challenges associated with configuring
+          environments, working with data formats,
+          troubleshooting issues, and validating
+          information throughout the process.
+        </p>
+
+        <p>
+          One of my biggest takeaways was that
+          technical success is not simply about
+          making a system work. It is also about
+          understanding why the system works,
+          identifying its limitations, and ensuring
+          that the resulting information can
+          support further analysis.
+        </p>
+
+      </section>
+
+
+      <!-- SECTION 5 -->
+
+      <section class="article-section">
+
+        <div class="section-number">05 / CLOUD COMPUTING</div>
+
+        <h2>Exploring Artificial Intelligence and Cloud Computing</h2>
+
+        <p>
+          Another important project was the
+          AI-Powered Resume Screening System
+          developed during IST 615, Cloud Management.
+          The project explored how artificial
+          intelligence and cloud technologies
+          could improve the recruitment process.
+        </p>
+
+        <p>
+          Reviewing resumes can be time-consuming,
+          particularly when organizations receive
+          hundreds of applications for a single
+          position. The project focused on designing
+          a system that could identify relevant
+          qualifications, compare applicants
+          against job requirements, and support
+          recruiters in evaluating candidates.
+        </p>
+
+        <p>
+          Microsoft Azure provided the foundation
+          for exploring the cloud architecture.
+          The system design considered services
+          such as Azure Blob Storage, Azure Functions,
+          and Azure SQL Database.
+        </p>
+
+        <p>
+          Beyond learning about cloud infrastructure,
+          the project helped me better understand
+          how different technical components can
+          be combined to address an organizational
+          challenge. It also reinforced the importance
+          of scalability, security, and managing
+          sensitive information appropriately.
+        </p>
+
+        <p>
+          One particularly important lesson involved
+          the ethical implications of using AI to
+          support hiring decisions. While automation
+          may reduce repetitive administrative work,
+          it can also introduce risks involving
+          fairness, bias, and transparency.
+        </p>
+
+        <p>
+          This experience helped me recognize that
+          a technically functional system is not
+          necessarily a responsible or effective
+          solution. Organizations must also evaluate
+          the accuracy of automated recommendations,
+          understand potential unintended consequences,
+          and maintain appropriate human oversight.
+        </p>
+
+        <p>
+          The project reinforced my interest in
+          artificial intelligence while encouraging
+          me to think more critically about how
+          AI systems should be designed, evaluated,
+          and used in practice.
+        </p>
+
+      </section>
+
+
+      <!-- SECTION 6 -->
+
+      <section class="article-section">
+
+        <div class="section-number">06 / MARKETING ANALYTICS</div>
+
+        <h2>Applying Data Science to My Own Business</h2>
+
+        <p>
+          One of the most meaningful opportunities
+          to connect my education with practical
+          experience came through my work with
+          Manteo, an outdoor product brand I have
+          been developing.
+        </p>
+
+        <p>
+          Manteo offers a multifunctional poncho
+          designed for camping, travel, and outdoor
+          activities. As a small business, one
+          of our challenges has been understanding
+          customer preferences, pricing expectations,
+          and market demand before committing
+          additional resources.
+        </p>
+
+        <p>
+          Through customer research associated
+          with MAR 653, Marketing Analytics,
+          I explored how customer feedback
+          and sales observations could provide
+          useful information for evaluating
+          our assumptions about the product.
+        </p>
+
+        <p>
+          During outdoor industry events, we
+          collected feedback through surveys,
+          conversations, and actual customer
+          interactions. The research focused
+          on identifying potential customers,
+          understanding product interest,
+          and evaluating pricing expectations.
+        </p>
+
+        <p>
+          One interesting discovery was that
+          some of our strongest interest came
+          from customer groups outside our
+          original target audience, particularly
+          older women, including mothers
+          and grandmothers.
+        </p>
+
+        <p>
+          We also found that many potential
+          customers expected pricing below
+          $100, which challenged our initial
+          assumptions about the product's
+          perceived value.
+        </p>
+
+        <p>
+          These findings created opportunities
+          to reconsider our marketing approach,
+          target audience, and pricing strategy.
+          More importantly, the experience
+          reinforced the importance of using
+          customer information to challenge
+          assumptions rather than simply
+          validate decisions already made.
+        </p>
+
+      </section>
+
+
+      <!-- SECTION 7 -->
+
+      <section class="article-section">
+
+        <div class="section-number">07 / ANALYTICAL JUDGMENT</div>
+
+        <h2>Recognizing the Limitations of Data</h2>
+
+        <p>
+          Working with Manteo also helped me
+          develop a greater appreciation
+          for the limitations of data.
+          While customer research can reveal
+          useful patterns, the reliability
+          of those findings depends on
+          the amount and quality of
+          information available.
+        </p>
+
+        <p>
+          As an emerging business, Manteo
+          is still developing its customer
+          database. Although the information
+          collected so far provides useful
+          insights into potential audiences,
+          it would be premature to use
+          the available data to produce
+          reliable quarterly sales forecasts.
+        </p>
+
+        <p>
+          A conversation with Claritas
+          reinforced this understanding.
+          While customer profiling may
+          be possible with the information
+          currently available, more
+          historical sales information
+          and a larger customer dataset
+          would be needed to support
+          more reliable predictive analysis.
+        </p>
+
+        <p>
+          This experience challenged
+          my earlier understanding
+          of what it means to apply
+          analytical techniques.
+        </p>
+
+        <p>
+          Learning how to build a predictive
+          model is valuable, but recognizing
+          when the available data is
+          insufficient can be equally
+          important.
+        </p>
+
+        <div class="highlight">
+          <p>
+            One of my biggest lessons has been
+            that data science is not about
+            applying the most advanced
+            technology available. It is
+            about selecting the right
+            approach for the information
+            and problem at hand.
+          </p>
+        </div>
+
+        <p>
+          I now place greater emphasis
+          on evaluating data quality,
+          recognizing uncertainty,
+          and understanding the assumptions
+          behind analytical findings.
+        </p>
+
+      </section>
+
+
+      <!-- SECTION 8 -->
+
+      <section class="article-section">
+
+        <div class="section-number">08 / PROGRAM LEARNING</div>
+
+        <h2>Connecting the Program Learning Outcomes</h2>
+
+        <p>
+          One of the broader goals of the
+          Applied Data Science program is
+          developing the ability to combine
+          technical, analytical, and
+          communication skills to generate
+          actionable insights.
+        </p>
+
+        <p>
+          Looking back at the coursework,
+          I can see how the individual
+          learning outcomes connect
+          rather than functioning as
+          separate areas of knowledge.
+        </p>
+
+        <p>
+          Data collection and management
+          provide the foundation for analysis.
+          Programming and analytical methods
+          allow information to be processed
+          and evaluated. Visualization
+          helps communicate patterns,
+          while predictive modeling can
+          support decisions about
+          potential future outcomes.
+        </p>
+
+        <p>
+          However, none of these capabilities
+          are particularly useful if
+          the findings cannot be understood
+          by the people responsible
+          for making decisions.
+        </p>
+
+        <p>
+          This is where communication
+          becomes especially important.
+          I have learned that presenting
+          results requires understanding
+          the audience and identifying
+          which information is most
+          relevant to their needs.
+        </p>
+
+        <p>
+          Ethical considerations also
+          influence every stage of
+          the process. Protecting
+          sensitive information,
+          evaluating potential bias,
+          and communicating uncertainty
+          are responsibilities that
+          extend beyond any single
+          analytical technique.
+        </p>
+
+        <p>
+          My three portfolio projects
+          demonstrate different parts
+          of this process. The environmental
+          project emphasizes data management
+          and programming. The resume
+          screening project explores
+          cloud computing and responsible
+          AI applications. Manteo
+          demonstrates how customer
+          information can support
+          practical business decisions.
+        </p>
+
+        <p>
+          Together, these experiences
+          helped me understand the
+          importance of connecting
+          technical work with
+          meaningful outcomes.
+        </p>
+
+      </section>
+
+
+      <!-- SECTION 9 -->
+
+      <section class="article-section">
+
+        <div class="section-number">09 / PROFESSIONAL APPLICATION</div>
+
+        <h2>Connecting Education With Professional Experience</h2>
+
+        <p>
+          My professional background
+          has strongly influenced how
+          I approach data science.
+          Throughout my career, I have
+          worked in environments
+          involving strategic planning,
+          program management, and
+          the evaluation of emerging
+          technologies.
+        </p>
+
+        <p>
+          These experiences have taught
+          me the importance of identifying
+          the actual problem before
+          determining which technology
+          or approach should be used
+          to address it.
+        </p>
+
+        <p>
+          The Applied Data Science
+          program strengthened this
+          perspective by introducing
+          more structured approaches
+          to collecting information,
+          evaluating evidence,
+          and interpreting results.
+        </p>
+
+        <p>
+          I have become more interested
+          in understanding how technical
+          solutions can be measured
+          and evaluated rather than
+          relying solely on their
+          proposed capabilities.
+        </p>
+
+        <p>
+          For example, when evaluating
+          an AI application, I now
+          consider questions involving
+          data requirements, accuracy,
+          reliability, security,
+          and the potential consequences
+          of incorrect recommendations.
+        </p>
+
+        <p>
+          This perspective is particularly
+          valuable when working with
+          technologies that may influence
+          important operational or
+          organizational decisions.
+        </p>
+
+        <p>
+          I believe one of my strengths
+          is the ability to connect
+          technical possibilities with
+          broader strategic objectives.
+          The program has helped me
+          better understand the technical
+          foundation required to
+          evaluate those possibilities
+          more effectively.
+        </p>
+
+      </section>
+
+
+      <!-- SECTION 10 -->
+
+      <section class="article-section">
+
+        <div class="section-number">10 / CHALLENGES</div>
+
+        <h2>Challenges and Unexpected Lessons</h2>
+
+        <p>
+          One of the biggest challenges
+          throughout the program
+          has been developing greater
+          confidence in my technical
+          abilities, particularly
+          programming and working
+          with unfamiliar systems.
+        </p>
+
+        <p>
+          While I am comfortable
+          evaluating problems and
+          identifying potential
+          solutions, independently
+          implementing those solutions
+          can require a different
+          set of skills.
+        </p>
+
+        <p>
+          Working through programming
+          exercises, database
+          configurations, and
+          data-processing workflows
+          helped me appreciate
+          the importance of
+          understanding the details
+          behind technical systems.
+        </p>
+
+        <p>
+          Another challenge involved
+          recognizing the difference
+          between producing a result
+          and understanding how
+          that result was obtained.
+        </p>
+
+        <p>
+          Modern technologies,
+          including artificial
+          intelligence, can accelerate
+          learning and support
+          technical work. However,
+          using these tools effectively
+          still requires understanding
+          their limitations and
+          evaluating their outputs.
+        </p>
+
+        <p>
+          I have learned that
+          being able to explain
+          a technical process
+          and identify potential
+          errors is just as
+          important as completing
+          the task itself.
+        </p>
+
+        <p>
+          Perhaps the biggest
+          surprise was discovering
+          how closely technical
+          and nontechnical skills
+          are connected.
+        </p>
+
+        <p>
+          Data science requires
+          analytical thinking,
+          communication, curiosity,
+          and the ability to
+          question assumptions.
+          These skills are
+          important regardless
+          of the technologies
+          being used.
+        </p>
+
+      </section>
+
+
+      <!-- SECTION 11 -->
+
+      <section class="article-section">
+
+        <div class="section-number">11 / PERSONAL DEVELOPMENT</div>
+
+        <h2>How My Perspective Has Changed</h2>
+
+        <p>
+          At the beginning of the
+          program, I was primarily
+          interested in learning
+          how to use emerging
+          technologies to solve
+          practical problems.
+        </p>
+
+        <p>
+          While that interest
+          remains, my understanding
+          of data science has
+          become more comprehensive.
+        </p>
+
+        <p>
+          I now recognize that
+          identifying the right
+          problem, understanding
+          the available information,
+          and evaluating potential
+          limitations are all
+          essential parts of
+          developing a solution.
+        </p>
+
+        <p>
+          I have also become
+          more aware of the
+          importance of communicating
+          uncertainty and avoiding
+          conclusions that are
+          not adequately supported
+          by the available data.
+        </p>
+
+        <p>
+          My experience with
+          Manteo demonstrates
+          this change particularly
+          well. Earlier in my
+          entrepreneurial experience,
+          I might have relied
+          more heavily on initial
+          customer reactions
+          when evaluating market
+          opportunities.
+        </p>
+
+        <p>
+          Today, I am more
+          conscious of sample
+          sizes, data quality,
+          and the need for
+          continued research
+          before making larger
+          business decisions.
+        </p>
+
+        <p>
+          Similarly, my experience
+          with the AI-powered
+          resume screening system
+          reinforced the importance
+          of considering fairness,
+          transparency, and
+          accountability when
+          implementing automation.
+        </p>
+
+        <p>
+          These experiences
+          have encouraged me
+          to approach problems
+          more thoughtfully
+          and evaluate solutions
+          from both technical
+          and practical perspectives.
+        </p>
+
+      </section>
+
+
+      <!-- SECTION 12 -->
+
+      <section class="article-section">
+
+        <div class="section-number">12 / LOOKING FORWARD</div>
+
+        <h2>Continuing My Development</h2>
+
+        <p>
+          Although the program
+          has strengthened my
+          technical foundation,
+          I recognize that
+          completing a degree
+          does not mean the
+          learning process
+          is finished.
+        </p>
+
+        <p>
+          One area where I
+          want to continue
+          developing is
+          programming proficiency.
+          I would like to
+          become more confident
+          independently writing,
+          troubleshooting,
+          and optimizing code
+          for data science
+          applications.
+        </p>
+
+        <p>
+          I also want to
+          develop greater
+          experience building
+          and evaluating machine
+          learning models.
+          Understanding how
+          models are trained,
+          validated, and
+          monitored is especially
+          important as AI
+          becomes more integrated
+          into organizational
+          processes.
+        </p>
+
+        <p>
+          Another area of
+          interest is the
+          responsible application
+          of artificial intelligence.
+          As these systems
+          become more capable,
+          organizations will
+          need professionals
+          who understand both
+          their technical
+          possibilities and
+          their limitations.
+        </p>
+
+        <p>
+          I intend to continue
+          applying what I have
+          learned to professional
+          challenges and
+          entrepreneurial projects.
+          These environments
+          provide opportunities
+          to test ideas,
+          evaluate results,
+          and develop practical
+          experience beyond
+          the classroom.
+        </p>
+
+        <p>
+          I also believe that
+          regular reflection
+          will remain an
+          important part
+          of my development.
+          Taking time to
+          evaluate what worked,
+          what could have
+          been improved,
+          and what knowledge
+          I still need
+          will help me
+          continue growing
+          professionally.
+        </p>
+
+      </section>
+
+
+      <!-- SECTION 13 -->
+
+      <section class="article-section">
+
+        <div class="section-number">13 / CONCLUSION</div>
+
+        <h2>Final Reflections</h2>
+
+        <p>
+          Looking back on my
+          experience in the
+          Applied Data Science
+          program, I believe
+          one of the most
+          important outcomes
+          has been developing
+          a more complete
+          understanding of
+          how data science
+          contributes to
+          solving real-world
+          problems.
+        </p>
+
+        <p>
+          The program provided
+          opportunities to
+          explore data management,
+          cloud computing,
+          artificial intelligence,
+          programming,
+          analytical methods,
+          and responsible
+          data use.
+        </p>
+
+        <p>
+          More importantly,
+          it helped me recognize
+          how these different
+          capabilities connect
+          and contribute
+          to meaningful
+          decision-making.
+        </p>
+
+        <p>
+          The projects selected
+          for this portfolio
+          represent different
+          aspects of that
+          development.
+          Each provided
+          an opportunity
+          to apply concepts,
+          encounter challenges,
+          and develop a
+          stronger understanding
+          of the relationship
+          between technical
+          knowledge and
+          practical value.
+        </p>
+
+        <p>
+          My goal moving
+          forward is not
+          necessarily to
+          become the strongest
+          programmer in
+          every environment.
+          Instead, I want
+          to develop the
+          technical depth,
+          analytical judgment,
+          and communication
+          skills necessary
+          to confidently
+          evaluate, develop,
+          and lead solutions
+          that create
+          measurable value.
+        </p>
+
+        <p>
+          Ultimately, I see
+          data science as
+          a discipline that
+          connects information,
+          technology,
+          and human judgment.
+          This program has
+          provided an important
+          foundation for
+          continuing to
+          develop those
+          abilities throughout
+          my career.
+        </p>
+
+      </section>
+
+
+      <!-- CLOSING -->
+
+      <section class="closing">
+
+        <div class="eyebrow">
+          Continuing the Journey
+        </div>
+
+        <h2>From Learning to Application</h2>
+
+        <p>
+          Exploring how data, technology,
+          and analytical thinking can
+          create meaningful value.
+        </p>
+
+        <a href="projects.html" class="button">
+          Explore My Projects
+        </a>
+
+      </section>
+
+    </article>
+
+  </main>
+
+
+  <footer>
+    <div class="container">
+
+      Syracuse University | MS Applied Data Science
+
+      <br>
+
+      Graduate Portfolio
+
+    </div>
+  </footer>
+
+</body>
+</html>
